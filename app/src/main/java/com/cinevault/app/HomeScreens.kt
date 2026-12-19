@@ -1,5 +1,6 @@
 package com.cinevault.app
 
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
@@ -147,6 +148,7 @@ fun HomeScreen(nav: Nav) {
     }
 }
 
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun HeroBanner(cards: List<Card>, onOpen: (Card) -> Unit) {
     val pager = rememberPagerState(pageCount = { cards.size })
